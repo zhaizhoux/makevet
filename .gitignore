@@ -1,0 +1,5 @@
+/makevet
+*.exe
+*.out
+coverage.txt
+.DS_Store
